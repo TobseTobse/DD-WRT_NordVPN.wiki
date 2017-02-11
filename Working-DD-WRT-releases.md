@@ -1,3 +1,5 @@
+DD-WRT firmware can be downloaded from ftp://ftp.dd-wrt.com - Please check the right release on https://dd-wrt.com before you download and flash.
+
 The DD-WRT NordVPN scripts are known to work with the following router models and releases:
 
 * Netgear Nighthawk AC1900 (R7000): v24-sp2 (10/07/14) kongac
