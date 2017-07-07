@@ -3,5 +3,5 @@ DD-WRT firmware can be downloaded from ftp://ftp.dd-wrt.com - Please check the r
 The DD-WRT NordVPN scripts are known to work with the following router models and releases:
 
 * Netgear Nighthawk AC1900 (R7000): Kong release v3.0-r31205M kongac (02/03/17) - http://www.desipro.de/ddwrt/K3-AC-Arm/r31205 initial flash: *R7000.chk or webupgrade: *ARM_STD.bin
-* TP-Link TL-WR1043ND v3: v3.0-r27783 std (09/08/15) - used v2 firmware from ftp://ftp.dd-wrt.com/betas/2015/09-08-2015-r27783/tplink_tl-wr1043nd-v2
-* TP-Link TL-WDR3600 v1.1: v3.0-r30731 std (10/06/16) - used v1 firmware from ftp://ftp.dd-wrt.com/betas/2016/10-06-2016-r30731/tplink_tl-wdr3600v1
+* TP-Link TL-WDR3600 v3: v3.0-r27783 std (09/08/15) - used v2 firmware from ftp://ftp.dd-wrt.com/betas/2015/09-08-2015-r27783/tplink_tl-wr1043nd-v2
+* TP-Link TL-WR1043ND v1.1: v3.0-r30731 std (10/06/16) - used v1 firmware from ftp://ftp.dd-wrt.com/betas/2016/10-06-2016-r30731/tplink_tl-wdr3600v1
