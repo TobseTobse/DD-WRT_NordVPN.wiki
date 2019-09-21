@@ -1,10 +1,11 @@
 DD-WRT firmware can be downloaded from ftp://ftp.dd-wrt.com - Please check the right release on https://dd-wrt.com before you download and flash.
 
-The DD-WRT NordVPN scripts are known to work with the following router models and releases:
+The DD-WRT NordVPN scripts are known to work with the following router models and DD-WRT releases:
 
-* TP-Link TL-WR1043ND v1.8: v3.0-r32170 std (06/01/17) - ftp://ftp.dd-wrt.com/betas/2017/06-01-2017-r32170/tplink_tl-wr1043nd
-* Netgear Nighthawk AC1900 (R7000): Kong release v3.0-r31205M kongac (02/03/17) - http://www.desipro.de/ddwrt/K3-AC-Arm/r31205 initial flash: *R7000.chk or webupgrade: *ARM_STD.bin
+* Netgear Nighthawk AC1900 (R7000): Kong release v3.0-r39960M kongac (06/08/19) - http://ddwrt-kong.clonevince.fr/39960/ initial flash: *R7000.chk or webupgrade: *ARM_STD.bin
+* Netgear Nighthawk X4S AC2600 (R7800): v3.0-r34900M kongat (02/14/18) (no URL provided)
 * TP-Link TL-WDR3600 v3: v3.0-r30731 std (10/06/16) - used v1 firmware from ftp://ftp.dd-wrt.com/betas/2016/10-06-2016-r30731/tplink_tl-wdr3600v1
 * TP-Link TL-WR1043ND v1.1: v3.0-r27783 std (09/08/15) - used v2 firmware from ftp://ftp.dd-wrt.com/betas/2015/09-08-2015-r27783/tplink_tl-wr1043nd-v2
+* TP-Link TL-WR1043ND v1.8: v3.0-r32170 std (06/01/17) - ftp://ftp.dd-wrt.com/betas/2017/06-01-2017-r32170/tplink_tl-wr1043nd
 * TP-Link TL-WR1043ND v3.0: v3.0-r36698 std (08/22/18) - used v3 firmware from ftp://ftp.dd-wrt.com/betas/2018/08-22-2018-r36698/tplink_tl-wr1043nd-v3
-* Netgear Nighthawk X4S AC2600 (R7800): v3.0-r34900M kongat (02/14/18) (no URL provided)
+
