@@ -2,7 +2,8 @@ DD-WRT firmware can be downloaded from ftp://ftp.dd-wrt.com - Please check the r
 
 The DD-WRT NordVPN scripts are known to work with the following router models and DD-WRT releases:
 
-* Netgear Nighthawk AC1900 (R7000): Kong release v3.0-r39960M kongac (06/08/19) - http://ddwrt-kong.clonevince.fr/39960 initial flash: *R7000.chk or webupgrade: *ARM_STD.bin
+* Asus RT-AC68U: Kong release v3.0-r39960M kongac (06/08/19) - http://ddwrt-kong.clonevince.fr/39960
+* Netgear Nighthawk AC1900 (R7000): Kong release v3.0-r39960M kongac (06/08/19) - https://www.myopenrouter.com/download/r7000p-dd-wrt-kong-summer-firmware-update initial flash: *R7000.chk or webupgrade: *ARM_STD.bin
 * Netgear Nighthawk X4S AC2600 (R7800): v3.0-r34900M kongat (02/14/18) (no URL provided)
 
 These routers are **not supported anymore by our scripts** due to low memory and missing openssl library in DD-WRT:
