@@ -8,7 +8,7 @@ The DD-WRT NordVPN scripts are known to work with the following router models an
 
 These routers are **NOT SUPPORTED by our scripts anymore** due to low memory and missing openssl library in DD-WRT:
 * ~~TP-Link TL-WDR3600 v3: v3.0-r30731 std (10/06/16) - used v1 firmware from ftp://ftp.dd-wrt.com/betas/2016/10-06-2016-r30731/tplink_tl-wdr3600v1~~
-* _TP-Link TL-WR1043ND v1.1: v3.0-r27783 std (09/08/15) - used v2 firmware from ftp://ftp.dd-wrt.com/betas/2015/09-08-2015-r27783/tplink_tl-wr1043nd-v2_
-* _TP-Link TL-WR1043ND v1.8: v3.0-r32170 std (06/01/17) - ftp://ftp.dd-wrt.com/betas/2017/06-01-2017-r32170/tplink_tl-wr1043nd_
-* _TP-Link TL-WR1043ND v3.0: v3.0-r36698 std (08/22/18) - used v3 firmware from ftp://ftp.dd-wrt.com/betas/2018/08-22-2018-r36698/tplink_tl-wr1043nd-v3_
+* ~~TP-Link TL-WR1043ND v1.1: v3.0-r27783 std (09/08/15) - used v2 firmware from ftp://ftp.dd-wrt.com/betas/2015/09-08-2015-r27783/tplink_tl-wr1043nd-v2~~
+* ~~TP-Link TL-WR1043ND v1.8: v3.0-r32170 std (06/01/17) - ftp://ftp.dd-wrt.com/betas/2017/06-01-2017-r32170/tplink_tl-wr1043nd~~
+* ~~TP-Link TL-WR1043ND v3.0: v3.0-r36698 std (08/22/18) - used v3 firmware from ftp://ftp.dd-wrt.com/betas/2018/08-22-2018-r36698/tplink_tl-wr1043nd-v3~~
 
