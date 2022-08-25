@@ -1,4 +1,4 @@
-DD-WRT firmware can be downloaded from ftp://ftp.dd-wrt.com - Please check the right release on https://dd-wrt.com before you download and flash.
+DD-WRT firmware can be downloaded from ftp://ftp.dd-wrt.com - Please check the right release on https://dd-wrt.com before you download and flash. Your device must be listed in https://wiki.dd-wrt.com/wiki/index.php/Supported_Devices.
 
 The DD-WRT NordVPN scripts are known to work with the following router models and DD-WRT releases:
 
